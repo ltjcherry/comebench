@@ -4,8 +4,8 @@
     "venue": "",
     "tagline": "A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation",
     "authors": [
-      {"name": "Huangyu", "sup": "2,*", "url": "https://openreview.net/profile?id=~Huangyuyu1"},
-      {"name": "Tianjiao Liang", "sup": "1,*", "url": "https://openreview.net/profile?id=~Tianjiao_Liang1"},
+      {"name": "Tianjiao Liang", "sup": "2,*", "url": "https://openreview.net/profile?id=~Tianjiao_Liang1"},
+      {"name": "Yu Huang", "sup": "1,*", "url": "https://openreview.net/profile?id=~Huangyuyu1"},
       {"name": "Kexin Zhang", "sup": "3", "url": "https://openreview.net/profile?id=~Kexin_Zhang22"},
       {"name": "Chenghao Sun", "sup": "4", "url": "https://openreview.net/profile?id=~Chenghao_Sun3"},
       {"name": "Ziyang Dong", "sup": "3", "url": "https://openreview.net/profile?id=~Ziyang_Dong1"},
@@ -14,7 +14,7 @@
       {"name": "Honggang Qi", "sup": "1", "url": "https://openreview.net/profile?id=~Honggang_Qi1"},
       {"name": "Ji Wang", "sup": "2", "url": "https://openreview.net/profile?id=~Ji_Wang7"}
     ],
-    "affiliations": ["University of the Chinese Academy of Sciences", "National University of Defense Technology", "Noetic Robotics", "Northwest Polytechnical University", "Beijing University of Posts and Telecommunications"],
+    "affiliations": ["National University of Defense Technology", "University of the Chinese Academy of Sciences", "Noetix Robotics", "Northwest Polytechnical University", "Beijing University of Posts and Telecommunications"],
     "affilNotes": "* These authors contributed equally to this work.",
     "links": {
       "paper": "",
@@ -24,7 +24,7 @@
       "github": "",
       "leaderboard": null
     },
-    "citation": "@misc{comebench2026,\n  title = {CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation},\n  author = {Huangyu and Tianjiao Liang and Kexin Zhang and Chenghao Sun and Ziyang Dong and Xiaodong Zhang and Wenhao Cui and Honggang Qi and Ji Wang},\n  year = {2026},\n  url = {https://ltjcherry.github.io/comebench/}\n}"
+    "citation": "@misc{comebench2026,\n  title = {CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation},\n  author = {Tianjiao Liang and Yu Huang and Kexin Zhang and Chenghao Sun and Ziyang Dong and Xiaodong Zhang and Wenhao Cui and Honggang Qi and Ji Wang},\n  year = {2026},\n  url = {https://ltjcherry.github.io/comebench/}\n}"
   },
 
   "hero": {
