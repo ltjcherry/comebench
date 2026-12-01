@@ -19,8 +19,8 @@
     "links": {
       "paper": "",
       "project": "https://github.com/ltjcherry/comebench",
-      "checkpoints": "",
-      "dataset": "",
+      "checkpoints": "https://huggingface.co/swayconscience/CoMeBench-checkpoints",
+      "dataset": "https://huggingface.co/datasets/swayconscience/CoMeBench-eval-tasks",
       "github": "",
       "leaderboard": null
     },
