@@ -11,8 +11,8 @@
       {"name": "Ziyang Dong", "sup": "3", "url": "https://openreview.net/profile?id=~Ziyang_Dong1"},
       {"name": "Xiaodong Zhang", "sup": "5", "url": "https://openreview.net/profile?id=~Xiaodong_Zhang19"},
       {"name": "Wenhao Cui", "sup": "3", "url": "https://openreview.net/profile?id=~Wenhao_Cui2"},
-      {"name": "Honggang Qi", "sup": "1", "url": "https://openreview.net/profile?id=~Honggang_Qi1"},
-      {"name": "Ji Wang", "sup": "2", "url": "https://openreview.net/profile?id=~Ji_Wang7"}
+      {"name": "Honggang Qi", "sup": "2", "url": "https://openreview.net/profile?id=~Honggang_Qi1"},
+      {"name": "Ji Wang", "sup": "1", "url": "https://openreview.net/profile?id=~Ji_Wang7"}
     ],
     "affiliations": ["National University of Defense Technology", "University of the Chinese Academy of Sciences", "Noetix Robotics", "Northwest Polytechnical University", "Beijing University of Posts and Telecommunications"],
     "affilNotes": "* These authors contributed equally to this work.",
