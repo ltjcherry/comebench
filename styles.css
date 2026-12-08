@@ -324,7 +324,7 @@ code { font-family: var(--mono); }
 .hero-sub {
   font-size: clamp(17px, 1.6vw, 21px);
   color: var(--text);
-  max-width: 720px;
+  max-width: 100%;
   margin: 0 auto 26px;
   line-height: 1.6;
 }
@@ -969,19 +969,22 @@ code { font-family: var(--mono); }
   padding: 48px 0 40px;
 }
 .footer-inner {
-  display: grid;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
   grid-template-columns: 1fr auto;
   gap: 24px 40px;
   align-items: start;
 }
 .footer-brand img { height: 20px; width: auto; margin-bottom: 10px; }
-.footer-brand p { font-size: 14px; color: var(--muted); margin: 0; max-width: 340px; }
+.footer-brand p { font-size: 14px; color: var(--muted); margin: 0; }
 
 .footer-links { display: flex; gap: 22px; flex-wrap: wrap; }
 .footer-links a { font-size: 14.5px; color: var(--muted); }
 .footer-links a:hover { color: var(--ink); }
 
 .footer-note {
+  width: 100%;
   grid-column: 1 / -1;
   font-size: 13px;
   color: #98a1b0;
@@ -1073,3 +1076,24 @@ body:has(.hero-video) .nav:not(.is-stuck) .nav-toggle span { background: white; 
 .author-name a:hover, .author-name a:focus-visible { text-decoration: underline; }
 .research-results th[scope="row"] { white-space: nowrap; text-align: left; }
 .research-results thead th.num { white-space: normal; min-width: 7em; }
+
+.hero-sub, .footer-brand p {
+  white-space: nowrap;
+  overflow-x: auto;
+}
+.footer-brand { max-width: 100%; }
+.demo-subs { grid-template-columns: 1fr; }
+.demo-subs:not(:has(em)) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+}
+.demo-subs:not(:has(em)) li {
+  align-items: baseline;
+  gap: 5px;
+  padding: 4px 8px;
+  border-radius: 5px;
+  background: #f3f6fa;
+}
+.demo-subs:not(:has(em)) .demo-sub-no { width: auto; color: #52637a; }
+.hero-video .hero-inner { min-width: 0; max-width: 100%; }

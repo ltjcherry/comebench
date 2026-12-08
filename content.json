@@ -46,6 +46,8 @@
       "eyebrow": "Overview",
       "heading": "Why CoMeBench",
       "paragraphs": [
+        "**Do two humanoid policies with nearly identical overall success rates have the same capabilities?**",
+        "GR00T N1.7 and DM0.5 succeed on 37.0% and 36.5% of trials, respectively. Yet their first-choice accuracies on memory tasks are 15% and 75%, while their long-horizon multi-goal success rates are 56% and 16%.",
         "A humanoid clearing a table sees the bin before it picks up the trash. Once the bin is out of view, the robot must remember which way to turn and hold on to the trash as it walks. Turning the wrong way and dropping the trash can produce the same task score, even though they reveal different failures.",
         "**CoMeBench** represents each task as a graph of skills. Each skill has a contract that specifies what must be true before it starts, what must remain true during execution, and what it must achieve. In the bin task, the first turn tests whether the robot recalls the destination. Keeping the trash in hand tests whether it can execute the transfer.",
         "Across 20 real-world tasks, CoMeBench reports task success, skill success, and how far a policy progresses through a valid sequence of skills. Keyframes mark subtask boundaries in the demonstrations. During evaluation, the first observed contract violation identifies where execution broke down."
@@ -102,7 +104,7 @@
       "items": [
         {"id": "A1", "tag": "General loco-manipulation", "tagColor": "a", "title": "Close the drawer", "text": "Walk to the table and close the open drawer.", "video": "assets/tasks/a1.mp4", "poster": "assets/tasks/a1.jpg"},
         {"id": "A2", "tag": "General loco-manipulation", "tagColor": "a", "title": "Transfer fruit to a plate", "text": "Move fruit from one table to the plate on another.", "video": "assets/tasks/a2.mp4", "poster": "assets/tasks/a2.jpg"},
-        {"id": "A3", "tag": "General loco-manipulation", "tagColor": "a", "title": "Carry the basket", "text": "Transport the storage basket to the marked area on the other table.", "video": "assets/tasks/a3.mp4", "poster": "assets/tasks/a3.jpg"},
+        {"id": "A3", "tag": "General loco-manipulation", "tagColor": "a", "title": "Carry the basket", "text": "Transport the storage basket to the area on the other table.", "video": "assets/tasks/a3.mp4", "poster": "assets/tasks/a3.jpg"},
         {"id": "A4", "tag": "General loco-manipulation", "tagColor": "a", "title": "Sort two fruits", "text": "Pick up one fruit with each hand and place each on its designated plate.", "video": "assets/tasks/a4.mp4", "poster": "assets/tasks/a4.jpg"},
         {"id": "B1", "tag": "General loco-manipulation", "tagColor": "a", "title": "Move a slipper to the upper shelf", "text": "Move a slipper from the lower to the upper shelf.", "video": "assets/tasks/b1.mp4", "poster": "assets/tasks/b1.jpg"},
         {"id": "B2", "tag": "General loco-manipulation", "tagColor": "a", "title": "Retrieve the basket from the cabinet", "text": "Kneel, retrieve the basket and place it on the counter.", "video": "assets/tasks/b2.mp4", "poster": "assets/tasks/b2.jpg"},
@@ -118,8 +120,8 @@
         {"id": "M4", "tag": "Memory-dependent", "tagColor": "b", "title": "Retrieve blocks from under cups", "text": "Retrieve the red block from under a cup, deliver it to the cart and return to uncover the blue block.", "video": "assets/tasks/m4.mp4", "poster": "assets/tasks/m4.jpg"},
         {"id": "H1", "tag": "Long-horizon", "tagColor": "d", "title": "Tidy the table", "text": "Push the cart to the table, tidy the table and place the fruit basket on it.", "video": "assets/tasks/h1.mp4", "poster": "assets/tasks/h1.jpg"},
         {"id": "H2", "tag": "Long-horizon", "tagColor": "d", "title": "Deliver office supplies", "text": "Deliver office supplies to the table and shelf, then park the cart.", "video": "assets/tasks/h2.mp4", "poster": "assets/tasks/h2.jpg"},
-        {"id": "H3", "tag": "Long-horizon", "tagColor": "d", "title": "Tidy the living room and store the cart", "text": "Inspect the living room, tidy it as needed, and park the cart beside the cabinet.", "video": "assets/tasks/h3.mp4", "poster": "assets/tasks/h3.jpg"},
-        {"id": "H4", "tag": "Long-horizon", "tagColor": "d", "title": "Restock the table and refrigerator", "text": "Inspect the table and refrigerator, then restock both from the cart.", "video": "assets/tasks/h4.mp4", "poster": "assets/tasks/h4.jpg"}
+        {"id": "H3", "tag": "Long-horizon", "tagColor": "d", "title": "Tidy the living room and store the cart", "text": "Inspect the living room, tidy it as needed, and park the cart beside the cabinet.", "video": "assets/tasks/h4.mp4", "poster": "assets/tasks/h4.jpg"},
+        {"id": "H4", "tag": "Long-horizon", "tagColor": "d", "title": "Restock the table and refrigerator", "text": "Inspect the table and refrigerator, then restock both from the cart.", "video": "assets/tasks/h3.mp4", "poster": "assets/tasks/h3.jpg"}
       ]
     },
 
@@ -198,7 +200,7 @@
       "alternate": true,
       "eyebrow": "Experimental results",
       "heading": "Policy evaluation on CoMeBench",
-      "description": "All metrics are percentages. Higher values indicate better performance.",
+      "description": "Each policy was evaluated in 10 real-robot trials per task (200 trials in total). All metrics are percentages.",
       "columns": [
         "Overall task success",
         "Skill success",
@@ -211,144 +213,144 @@
         {
           "model": "OpenVLA",
           "cells": [
-            "4",
-            "7.2",
+            "4.0",
+            "6.2",
             "5.2",
             "6.7",
-            "0",
-            "0"
+            "0.0",
+            "0.0"
           ]
         },
         {
           "model": "π₀-FAST",
           "cells": [
-            "8",
-            "13.5",
-            "10.2",
-            "12.6",
-            "0",
-            "0"
+            "8.0",
+            "11.7",
+            "9.5",
+            "12.5",
+            "0.0",
+            "0.0"
           ]
         },
         {
           "model": "GR00T N1.7",
           "cells": [
-            "37",
-            "65.9",
-            "59.2",
+            "37.0",
+            "56.9",
+            "51.2",
             "48.3",
-            "20",
-            "76"
+            "15.0",
+            "56.0"
           ]
         },
         {
           "model": "DM0.5",
           "cells": [
-            "47",
-            "73.2",
-            "60",
-            "56",
-            "85",
-            "53"
+            "36.5",
+            "51.8",
+            "51.8",
+            "35.8",
+            "75.0",
+            "16.0"
           ]
         },
         {
           "model": "π₀.₅",
           "cells": [
-            "15",
-            "25",
-            "21",
-            "25",
-            "0",
-            "0"
+            "15.0",
+            "21.6",
+            "18.1",
+            "25.0",
+            "0.0",
+            "0.0"
           ]
         },
         {
           "model": "π₀",
           "cells": [
-            "8",
-            "12.3",
-            "9.3",
-            "11",
-            "0",
-            "0"
+            "8.0",
+            "10.7",
+            "9.0",
+            "10.8",
+            "0.0",
+            "0.0"
           ]
         },
         {
           "model": "Ψ₀",
           "cells": [
-            "22",
-            "50.8",
-            "33.6",
-            "28",
-            "5",
-            "45"
+            "22.0",
+            "43.9",
+            "29.0",
+            "28.3",
+            "5.0",
+            "34.0"
           ]
         },
         {
           "model": "LingBot-VLA",
           "cells": [
-            "43",
-            "77.2",
-            "69.2",
-            "54.7",
-            "20",
-            "52"
+            "40.0",
+            "66.7",
+            "59.8",
+            "50.0",
+            "20.0",
+            "41.5"
           ]
         },
         {
           "model": "MemoryVLA",
           "cells": [
-            "25",
-            "37.6",
-            "34.7",
-            "27",
-            "60",
-            "45"
+            "25.0",
+            "32.4",
+            "30.0",
+            "26.7",
+            "40.0",
+            "36.0"
           ]
         },
         {
           "model": "WholeBodyMem",
           "cells": [
-            "34",
-            "58.4",
-            "63.8",
-            "59.7",
-            "40",
-            "57"
+            "34.0",
+            "50.5",
+            "55.1",
+            "40.0",
+            "40.0",
+            "45.5"
           ]
         },
         {
           "model": "DreamZero",
           "cells": [
-            "17",
-            "48.2",
-            "25.7",
-            "23",
-            "5",
-            "20"
+            "17.0",
+            "41.7",
+            "22.2",
+            "23.3",
+            "5.0",
+            "16.0"
           ]
         },
         {
           "model": "WB-WAM",
           "cells": [
-            "1",
-            "3.4",
-            "1.6",
-            "6.3",
-            "0",
-            "0"
+            "4.0",
+            "3.0",
+            "5.0",
+            "6.7",
+            "0.0",
+            "0.0"
           ]
         },
         {
           "model": "ω-0",
           "cells": [
-            "2",
-            "5.3",
-            "3.4",
-            "13",
-            "0",
-            "0"
+            "2.0",
+            "4.6",
+            "3.0",
+            "3.3",
+            "0.0",
+            "0.0"
           ]
         }
       ],
@@ -385,7 +387,7 @@
             "0",
             "0",
             "0",
-            "3"
+            "5.2"
           ]
         },
         {
@@ -399,7 +401,7 @@
             "0",
             "0",
             "0",
-            "8"
+            "25.6"
           ]
         },
         {
@@ -413,7 +415,7 @@
             "0",
             "0",
             "0",
-            "5"
+            "7.2"
           ]
         },
         {
@@ -427,21 +429,21 @@
             "40",
             "20",
             "20",
-            "48"
+            "54.8"
           ]
         },
         {
           "model": "DM0.5",
           "cells": [
             "40",
-            "60",
+            "20",
             "100",
             "100",
             "60",
             "100",
             "60",
             "80",
-            "82"
+            "79.3"
           ]
         },
         {
@@ -452,14 +454,14 @@
             "80",
             "80",
             "20",
-            "60",
             "20",
-            "60",
-            "37"
+            "20",
+            "20",
+            "40.0"
           ]
         }
       ],
-      "note": "All values are percentages. Mean progress gives equal weight to each of the four tasks."
+      "note": "All values are percentages. Mean progress measures the valid prefix of completed actions, averaged across 40 trials (10 per task)."
     },
     {
       "type": "code",

@@ -363,9 +363,7 @@
             '#cite'
           )}
         </div>
-        <p class="footer-note">© ${new Date().getFullYear()} ${esc(
-          (s.affiliations && s.affiliations[0]) || s.title
-        )}. Page layout inspired by common academic project pages.</p>
+        <p class="footer-note">© ${new Date().getFullYear()} Noetix Robotics.</p>
       </div>`;
   }
 
