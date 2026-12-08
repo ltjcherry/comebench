@@ -98,7 +98,6 @@
     const L = s.links || {};
     const cta = [
       ['Paper', 'paper', L.paper, 'btn-primary'],
-      ['Project', 'code', L.project || L.code, ''],
       ['Dataset', 'dataset', L.dataset, ''],
       ['Checkpoints', 'checkpoints', L.checkpoints, ''],
       ['Results', 'chart', L.leaderboard || '#leaderboard', '']
@@ -358,7 +357,7 @@
           <p>${md(s.tagline || '')}</p>
         </div>
         <div class="footer-links">
-          ${link('Paper', L.paper)}${link('Project', L.project || L.code)}${link('Dataset', L.dataset)}${link(
+          ${link('Paper', L.paper)}${link('Dataset', L.dataset)}${link(
             'Citation',
             '#cite'
           )}

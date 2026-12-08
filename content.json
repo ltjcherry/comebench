@@ -18,7 +18,6 @@
     "affilNotes": "* These authors contributed equally to this work.",
     "links": {
       "paper": "",
-      "project": "https://github.com/ltjcherry/comebench",
       "checkpoints": "https://huggingface.co/swayconscience/CoMeBench-checkpoints",
       "dataset": "https://huggingface.co/datasets/swayconscience/CoMeBench-eval-tasks",
       "github": "",
@@ -118,7 +117,7 @@
         {"id": "M2", "tag": "Memory-dependent", "tagColor": "b", "title": "Select the designated basket", "text": "Place the bottle in the previously designated basket.", "video": "assets/tasks/m2.mp4", "poster": "assets/tasks/m2.jpg"},
         {"id": "M3", "tag": "Memory-dependent", "tagColor": "b", "title": "Resume flipping after an interruption", "text": "Flip each scattered block once. Rebuild the collapsed stack when interrupted, then resume flipping.", "video": "assets/tasks/m3.mp4", "poster": "assets/tasks/m3.jpg"},
         {"id": "M4", "tag": "Memory-dependent", "tagColor": "b", "title": "Retrieve blocks from under cups", "text": "Retrieve the red block from under a cup, deliver it to the cart and return to uncover the blue block.", "video": "assets/tasks/m4.mp4", "poster": "assets/tasks/m4.jpg"},
-        {"id": "H1", "tag": "Long-horizon", "tagColor": "d", "title": "Tidy the table", "text": "Push the cart to the table, tidy the table and place the fruit basket on it.", "video": "assets/tasks/h1.mp4", "poster": "assets/tasks/h1.jpg"},
+        {"id": "H1", "tag": "Long-horizon", "tagColor": "d", "title": "Tidy the table", "text": "Push the cart to the table, tidy the table, and place the cup and bottle on it.", "video": "assets/tasks/h1.mp4", "poster": "assets/tasks/h1.jpg"},
         {"id": "H2", "tag": "Long-horizon", "tagColor": "d", "title": "Deliver office supplies", "text": "Deliver office supplies to the table and shelf, then park the cart.", "video": "assets/tasks/h2.mp4", "poster": "assets/tasks/h2.jpg"},
         {"id": "H3", "tag": "Long-horizon", "tagColor": "d", "title": "Tidy the living room and store the cart", "text": "Inspect the living room, tidy it as needed, and park the cart beside the cabinet.", "video": "assets/tasks/h4.mp4", "poster": "assets/tasks/h4.jpg"},
         {"id": "H4", "tag": "Long-horizon", "tagColor": "d", "title": "Restock the table and refrigerator", "text": "Inspect the table and refrigerator, then restock both from the cart.", "video": "assets/tasks/h3.mp4", "poster": "assets/tasks/h3.jpg"}
